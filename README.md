@@ -27,13 +27,13 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
 | **vLLM-Omni** | Fuse H3 final affine and FP32 promotion | [#8677](https://github.com/vllm-project/vllm-omni/pull/8677) |
-| **SGLang** | scheduler: bound chunked prefill continuations by allocatable KV capacity | [#53397](https://github.com/sgl-project/sglang/pull/53397) |
-| **FlashInfer** | fix(quantization): guard batched and grouped NVFP4 quantize on SM100+ | [#10065](https://github.com/flashinfer-ai/flashinfer/pull/10065) |
-| **SGLang** | \[NVIDIA\] dsa: Bound DCP prefill gather scratch | [#53362](https://github.com/sgl-project/sglang/pull/53362) |
+| **SGLang** | \[Perf\] engram: Preserve checkpoint pages during host-table prefault | [#54447](https://github.com/sgl-project/sglang/pull/54447) |
+| **SGLang** | moe: Reject zero block size in align kernel | [#54425](https://github.com/sgl-project/sglang/pull/54425) |
+| **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
+| **FlashInfer** | fix(xqa): support SM90 FP8 MTP verify and ragged Q | [#10170](https://github.com/flashinfer-ai/flashinfer/pull/10170) |
+| **FlashInfer** | perf(gemm): bucket SM12x bmm\_fp8 auto backends | [#10168](https://github.com/flashinfer-ai/flashinfer/pull/10168) |
+| **vLLM** | \[gRPC\] Add explicit text/tokens output modes to Inference | [#70853](https://github.com/vllm-project/vllm/pull/70853) |
 | **vLLM** | \[Perf\]\[Scheduler\] Skip spec padding once the batch is nonuniform | [#69887](https://github.com/vllm-project/vllm/pull/69887) |
-| **FlashInfer** | fix(gemm): retune SM120 FP4 when Stream-K policy changes | [#9941](https://github.com/flashinfer-ai/flashinfer/pull/9941) |
-| **llm-d/llm-d-router** | coordinator: add experimental single-rank HTTP Mooncake KV handoff | [#4488](https://github.com/llm-d/llm-d-router/pull/4488) |
-| **kvcache-ai/Mooncake** | \[Conductor\] Scope shared-tier hits by engine backend eligibility | [#5762](https://github.com/kvcache-ai/Mooncake/pull/5762) |
 
 [All open upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Aopen+-user%3AYaoleWu)
 
