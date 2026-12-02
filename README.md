@@ -27,13 +27,13 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
 | **vLLM-Omni** | Fuse H3 final affine and FP32 promotion | [#8677](https://github.com/vllm-project/vllm-omni/pull/8677) |
-| **SGLang** | \[Perf\] engram: Preserve checkpoint pages during host-table prefault | [#54447](https://github.com/sgl-project/sglang/pull/54447) |
-| **SGLang** | moe: Reject zero block size in align kernel | [#54425](https://github.com/sgl-project/sglang/pull/54425) |
+| **SGLang** | multimodal: Limit decoded image pixels | [#54774](https://github.com/sgl-project/sglang/pull/54774) |
+| **FlashInfer** | Align explicit MXFP4 scale-copy layouts | [#10286](https://github.com/flashinfer-ai/flashinfer/pull/10286) |
+| **SGLang** | hicache: Trace L3 token reuse at prefill admission | [#54682](https://github.com/sgl-project/sglang/pull/54682) |
+| **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
 | **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
 | **FlashInfer** | fix(xqa): support SM90 FP8 MTP verify and ragged Q | [#10170](https://github.com/flashinfer-ai/flashinfer/pull/10170) |
-| **FlashInfer** | perf(gemm): bucket SM12x bmm\_fp8 auto backends | [#10168](https://github.com/flashinfer-ai/flashinfer/pull/10168) |
 | **vLLM** | \[gRPC\] Add explicit text/tokens output modes to Inference | [#70853](https://github.com/vllm-project/vllm/pull/70853) |
-| **vLLM** | \[Perf\]\[Scheduler\] Skip spec padding once the batch is nonuniform | [#69887](https://github.com/vllm-project/vllm/pull/69887) |
 
 [All open upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Aopen+-user%3AYaoleWu)
 
