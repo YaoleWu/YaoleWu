@@ -27,9 +27,9 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
 | **vLLM-Omni** | Fuse H3 final affine and FP32 promotion | [#8677](https://github.com/vllm-project/vllm-omni/pull/8677) |
-| **SGLang** | multimodal: Limit decoded image pixels | [#54774](https://github.com/sgl-project/sglang/pull/54774) |
+| **SGLang** | pd: Add a Mooncake worker pair warmup probe | [#55000](https://github.com/sgl-project/sglang/pull/55000) |
+| **SGLang** | mooncake: Match PD transfer metrics to the request window | [#54958](https://github.com/sgl-project/sglang/pull/54958) |
 | **FlashInfer** | Align explicit MXFP4 scale-copy layouts | [#10286](https://github.com/flashinfer-ai/flashinfer/pull/10286) |
-| **SGLang** | hicache: Trace L3 token reuse at prefill admission | [#54682](https://github.com/sgl-project/sglang/pull/54682) |
 | **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
 | **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
 | **FlashInfer** | fix(xqa): support SM90 FP8 MTP verify and ragged Q | [#10170](https://github.com/flashinfer-ai/flashinfer/pull/10170) |
