@@ -26,9 +26,9 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
+| **SGLang** | \[Perf\] multimodal: Bound K3 video preprocessing memory | [#56284](https://github.com/sgl-project/sglang/pull/56284) |
+| **SGLang** | hicache: Separate raw and scaled FP8 MLA keys | [#56280](https://github.com/sgl-project/sglang/pull/56280) |
 | **FlashInfer** | fix(autotuner): use canonical cuBLASLt config identity for FP8 TP sync | [#10408](https://github.com/flashinfer-ai/flashinfer/pull/10408) |
-| **SGLang** | pd: Add a Mooncake worker pair warmup probe | [#55000](https://github.com/sgl-project/sglang/pull/55000) |
-| **SGLang** | mooncake: Match PD transfer metrics to the request window | [#54958](https://github.com/sgl-project/sglang/pull/54958) |
 | **FlashInfer** | Align explicit MXFP4 scale-copy layouts | [#10286](https://github.com/flashinfer-ai/flashinfer/pull/10286) |
 | **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
 | **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
