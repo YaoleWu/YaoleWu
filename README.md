@@ -26,14 +26,14 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
-| **SGLang** | \[Perf\] multimodal: Bound K3 video preprocessing memory | [#56284](https://github.com/sgl-project/sglang/pull/56284) |
-| **SGLang** | hicache: Separate raw and scaled FP8 MLA keys | [#56280](https://github.com/sgl-project/sglang/pull/56280) |
+| **vLLM** | \[Perf\]\[Kimi-K3\] Skip response rescans after opening the tools channel | [#73360](https://github.com/vllm-project/vllm/pull/73360) |
+| **vLLM** | \[Core\] Log CUDA graph dispatch with timed iterations | [#73359](https://github.com/vllm-project/vllm/pull/73359) |
+| **SGLang** | mem\_cache: Reclaim only the pages needed for static paged decode | [#56987](https://github.com/sgl-project/sglang/pull/56987) |
+| **FlashInfer** | fix(moe): honor caller-owned workspace with automatic DA enabled | [#10673](https://github.com/flashinfer-ai/flashinfer/pull/10673) |
+| **SGLang** | kimi-k3: Strip truncated thinking markers at stream end | [#56974](https://github.com/sgl-project/sglang/pull/56974) |
 | **FlashInfer** | fix(autotuner): use canonical cuBLASLt config identity for FP8 TP sync | [#10408](https://github.com/flashinfer-ai/flashinfer/pull/10408) |
-| **FlashInfer** | Align explicit MXFP4 scale-copy layouts | [#10286](https://github.com/flashinfer-ai/flashinfer/pull/10286) |
 | **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
 | **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
-| **vLLM** | \[gRPC\] Add explicit text/tokens output modes to Inference | [#70853](https://github.com/vllm-project/vllm/pull/70853) |
-| **vLLM** | \[Perf\]\[Scheduler\] Skip spec padding once the batch is nonuniform | [#69887](https://github.com/vllm-project/vllm/pull/69887) |
 
 [All open upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Aopen+-user%3AYaoleWu)
 
