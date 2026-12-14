@@ -26,12 +26,12 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
+| **FlashInfer** | fix(quantization): avoid zero-grid launches for empty NVFP4 experts | [#10822](https://github.com/flashinfer-ai/flashinfer/pull/10822) |
 | **vLLM** | \[Perf\]\[Kimi-K3\] Skip response rescans after opening the tools channel | [#73360](https://github.com/vllm-project/vllm/pull/73360) |
 | **vLLM** | \[Core\] Log CUDA graph dispatch with timed iterations | [#73359](https://github.com/vllm-project/vllm/pull/73359) |
 | **SGLang** | mem\_cache: Reclaim only the pages needed for static paged decode | [#56987](https://github.com/sgl-project/sglang/pull/56987) |
 | **FlashInfer** | fix(moe): honor caller-owned workspace with automatic DA enabled | [#10673](https://github.com/flashinfer-ai/flashinfer/pull/10673) |
 | **SGLang** | kimi-k3: Strip truncated thinking markers at stream end | [#56974](https://github.com/sgl-project/sglang/pull/56974) |
-| **FlashInfer** | fix(autotuner): use canonical cuBLASLt config identity for FP8 TP sync | [#10408](https://github.com/flashinfer-ai/flashinfer/pull/10408) |
 | **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
 | **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
 
