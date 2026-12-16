@@ -26,12 +26,12 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
+| **FlashInfer** | perf(gemm): resolve cached FP8 cuBLASLt tactics with one bucket lookup | [#10970](https://github.com/flashinfer-ai/flashinfer/pull/10970) |
+| **FlashInfer** | feat(moe\_ep): reuse scheduler token bounds in MegaMoE forward and staging | [#10967](https://github.com/flashinfer-ai/flashinfer/pull/10967) |
 | **SGLang** | \[Perf\] \[NVIDIA\] dsv41: Reuse prefill indexer kernels across request lengths | [#58412](https://github.com/sgl-project/sglang/pull/58412) |
 | **SGLang** | benchmark: Exclude interrupted Chat requests from throughput | [#58329](https://github.com/sgl-project/sglang/pull/58329) |
-| **FlashInfer** | fix(quantization): avoid zero-grid launches for empty NVFP4 experts | [#10822](https://github.com/flashinfer-ai/flashinfer/pull/10822) |
 | **vLLM** | \[Perf\]\[Kimi-K3\] Skip response rescans after opening the tools channel | [#73360](https://github.com/vllm-project/vllm/pull/73360) |
 | **vLLM** | \[Core\] Log CUDA graph dispatch with timed iterations | [#73359](https://github.com/vllm-project/vllm/pull/73359) |
-| **FlashInfer** | fix(moe): honor caller-owned workspace with automatic DA enabled | [#10673](https://github.com/flashinfer-ai/flashinfer/pull/10673) |
 | **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
 | **kvcache-ai/Mooncake** | \[Store\] Batched read outcomes and segment preference | [#5983](https://github.com/kvcache-ai/Mooncake/pull/5983) |
 
