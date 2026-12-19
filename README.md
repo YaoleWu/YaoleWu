@@ -1,10 +1,12 @@
 # <a href="https://yaolewu.github.io/"><img align="right" width="39%" src="assets/desk.webp" alt="At my desk in Beijing, with a sleeping cat and a view of the city" /></a> Hi, I’m wuyaole
 
-I work on **LLM serving and multimodal inference**. I’m interested in what we can reuse between requests, from KV caches to text features for video generation.
+I work on **LLM serving and multimodal inference**.
+
+In [**FlashInfer #10163**](https://github.com/flashinfer-ai/flashinfer/pull/10163), I tuned FP8 MQA decode on the RTX PRO 5000. [Four operator benchmarks](https://github.com/flashinfer-ai/flashinfer/pull/9778) measured a **1.06–1.11× speedup** over the default kernel selection.
 
 I build [**Repository Memory**](https://github.com/YaoleWu/repository-memory) so coding agents can point to the exact commit, file and lines behind an answer.
 
-[**Website ↗**](https://yaolewu.github.io/) · [**中文主页 ↗**](https://yaolewu.github.io/zh/)
+[**Inference benchmarks ↗**](https://yaolewu.github.io/#performance) · [Website](https://yaolewu.github.io/) · [中文主页](https://yaolewu.github.io/zh/)
 
 <!-- PR-SYNC:START -->
 ### Merged contributions
