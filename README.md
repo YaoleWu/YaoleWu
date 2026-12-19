@@ -26,11 +26,11 @@ Selected open, non-draft proposals. Titles and status sync from GitHub daily.
 
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
+| **SGLang** | \[Perf\] cp: fill interleaved MoE token count on device | [#59291](https://github.com/sgl-project/sglang/pull/59291) |
 | **FlashInfer** | feat(experimental): add SM12x Triton Gated DeltaProduct prefill backend | [#11030](https://github.com/flashinfer-ai/flashinfer/pull/11030) |
 | **kvcache-ai/Mooncake** | \[Store\] Persist PutEnd OpLog before publishing metadata | [#6601](https://github.com/kvcache-ai/Mooncake/pull/6601) |
 | **FlashInfer** | perf(cake\_qsa\_nvfp4): tune split overrides for 110-SM SM120 devices | [#11025](https://github.com/flashinfer-ai/flashinfer/pull/11025) |
 | **SGLang** | \[Perf\] scheduler: Stop prefix matching when prefill reaches its request cap | [#58810](https://github.com/sgl-project/sglang/pull/58810) |
-| **SGLang** | \[Perf\] mamba: Reuse causal conv1d prefill kernels across token counts | [#58806](https://github.com/sgl-project/sglang/pull/58806) |
 | **vLLM** | \[Perf\]\[Kimi-K3\] Skip response rescans after opening the tools channel | [#73360](https://github.com/vllm-project/vllm/pull/73360) |
 | **vLLM** | \[Core\] Log CUDA graph dispatch with timed iterations | [#73359](https://github.com/vllm-project/vllm/pull/73359) |
 | **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
