@@ -2,15 +2,9 @@
 
 I work on **LLM serving and multimodal inference**. I’m interested in what we can reuse between requests, from KV caches to text features for video generation.
 
-I also build tools that help coding agents find the commit or conversation behind a decision.
+I build [**Repository Memory**](https://github.com/YaoleWu/repository-memory) so coding agents can point to the exact commit, file and lines behind an answer.
 
 [**Website ↗**](https://yaolewu.github.io/) · [**中文主页 ↗**](https://yaolewu.github.io/zh/)
-
-### Tools I build
-
-- **[Repository Memory](https://github.com/YaoleWu/repository-memory)** · Search a codebase from the CLI or over MCP and get citations down to the commit, file and line.
-- **[Session Search Pro](https://github.com/YaoleWu/dsh-session-search-pro)** · Find a decision in a live or saved DeepSeek Harness session and read the original exchange.
-- **[DSH Ops Kit](https://github.com/YaoleWu/dsh-ops-kit)** · Plan benchmarks, search project notes and check plugins before release.
 
 <!-- PR-SYNC:START -->
 ### Merged contributions
@@ -44,7 +38,6 @@ I also build tools that help coding agents find the commit or conversation behin
 <details>
 <summary>More projects</summary>
 
-- [Review Workflow](https://github.com/YaoleWu/review-workflow) · Compare independent reviews and resolve disagreements.
 - [Terminal-Bench](https://github.com/YaoleWu/terminal-bench-rl-novita-benchmark) · Test whether a coding agent can add a Novita sandbox backend to Terminal-Bench RL.
 - [Verifiable distributed inference](https://github.com/YaoleWu/Distributed_inference_system_under_ZKP) · My undergraduate project.
 
