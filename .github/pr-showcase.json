@@ -27,7 +27,8 @@
     "NVlabs/Sana": "Sana",
     "MLT-OSS/FirstData": "FirstData",
     "kvcache-ai/Mooncake": "Mooncake",
-    "NVIDIA/TensorRT-LLM": "TensorRT-LLM"
+    "NVIDIA/TensorRT-LLM": "TensorRT-LLM",
+    "CalvinXKY/InfraTech": "InfraTech"
   },
   "featured_merged": [
     "sgl-project/sglang#54682",
@@ -37,10 +38,10 @@
     "kvcache-ai/Mooncake#5698"
   ],
   "featured_merged_descriptions": {
-    "sgl-project/sglang#54682": "Trace which storage hits actually contribute tokens to prefill.",
-    "flashinfer-ai/flashinfer#10408": "Match FP8 tuning candidates across GPUs using cuBLASLt configuration fields.",
-    "vllm-project/vllm#61799": "Include CLIP classification tokens when mapping LoRA rows for LLaVA images.",
-    "hao-ai-lab/FastVideo#2022": "Reuse text features across MiniMax-H3 video seeds on a single GPU.",
-    "kvcache-ai/Mooncake#5698": "Let transfer benchmarks skip warmup to measure the first transfer."
+    "sgl-project/sglang#54682": "Trace L3 cache reuse at prefill.",
+    "flashinfer-ai/flashinfer#10408": "Match FP8 tuning choices across GPUs.",
+    "vllm-project/vllm#61799": "Fix LoRA row counts for LLaVA images.",
+    "hao-ai-lab/FastVideo#2022": "Reuse text features across MiniMax-H3 seeds.",
+    "kvcache-ai/Mooncake#5698": "Make warmup optional in tebench."
   }
 }

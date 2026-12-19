@@ -1,6 +1,4 @@
-<a href="https://yaolewu.github.io/"><img align="right" width="39%" src="assets/desk.webp" alt="At my desk in Beijing, with a sleeping cat and a view of the city" /></a>
-
-# Hi, I’m wuyaole
+# <a href="https://yaolewu.github.io/"><img align="right" width="39%" src="assets/desk.webp" alt="At my desk in Beijing, with a sleeping cat and a view of the city" /></a> Hi, I’m wuyaole
 
 I work on **LLM serving and multimodal inference**. I’m interested in what we can reuse between requests, from KV caches to text features for video generation.
 
@@ -19,20 +17,20 @@ I also build tools that help coding agents find the commit or conversation behin
 
 | Project | Contribution |
 | :--- | :--- |
-| [**SGLang** #54682](https://github.com/sgl-project/sglang/pull/54682) | Trace which storage hits actually contribute tokens to prefill. |
-| [**FlashInfer** #10408](https://github.com/flashinfer-ai/flashinfer/pull/10408) | Match FP8 tuning candidates across GPUs using cuBLASLt configuration fields. |
-| [**vLLM** #61799](https://github.com/vllm-project/vllm/pull/61799) | Include CLIP classification tokens when mapping LoRA rows for LLaVA images. |
-| [**FastVideo** #2022](https://github.com/hao-ai-lab/FastVideo/pull/2022) | Reuse text features across MiniMax-H3 video seeds on a single GPU. |
-| [**Mooncake** #5698](https://github.com/kvcache-ai/Mooncake/pull/5698) | Let transfer benchmarks skip warmup to measure the first transfer. |
+| [**SGLang** #54682](https://github.com/sgl-project/sglang/pull/54682) | Trace L3 cache reuse at prefill. |
+| [**FlashInfer** #10408](https://github.com/flashinfer-ai/flashinfer/pull/10408) | Match FP8 tuning choices across GPUs. |
+| [**vLLM** #61799](https://github.com/vllm-project/vllm/pull/61799) | Fix LoRA row counts for LLaVA images. |
+| [**FastVideo** #2022](https://github.com/hao-ai-lab/FastVideo/pull/2022) | Reuse text features across MiniMax-H3 seeds. |
+| [**Mooncake** #5698](https://github.com/kvcache-ai/Mooncake/pull/5698) | Make warmup optional in tebench. |
 
-[All merged PRs →](https://github.com/search?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Amerged+-user%3AYaoleWu&type=pullrequests) · [Notes on these changes →](https://yaolewu.github.io/#contributions)
+[All merged PRs →](https://github.com/search?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Amerged+-user%3AYaoleWu&type=pullrequests) · [How they work →](https://yaolewu.github.io/#contributions)
 
 <details>
-<summary>Work in progress · selected open PRs</summary>
+<summary>Selected open PRs</summary>
 
 | Project | Proposed change |
 | :--- | :--- |
-| [**CalvinXKY/InfraTech** #9](https://github.com/CalvinXKY/InfraTech/pull/9) | feat: compare Kimi K3.1 Pro and K3 attention in the 3D viewer |
+| [**InfraTech** #9](https://github.com/CalvinXKY/InfraTech/pull/9) | feat: compare Kimi K3.1 Pro and K3 attention in the 3D viewer |
 | [**vLLM** #75828](https://github.com/vllm-project/vllm/pull/75828) | \[Perf\]\[Pooling\] Overlap image preparation across embedding requests |
 | [**FlashInfer** #11104](https://github.com/flashinfer-ai/flashinfer/pull/11104) | feat(experimental): run Gated DeltaProduct decode and MTP verification on SM12x |
 | [**SGLang** #59291](https://github.com/sgl-project/sglang/pull/59291) | \[Perf\] cp: fill interleaved MoE token count on device |

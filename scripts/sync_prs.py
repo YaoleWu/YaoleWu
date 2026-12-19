@@ -114,8 +114,8 @@ def render(config, merged, opened):
         "### Merged contributions",
         table(select_prs(merged, config, "merged"), config, "merged"),
         f"[All merged PRs →]({search_link(author, 'merged')}) · "
-        "[Notes on these changes →](https://yaolewu.github.io/#contributions)",
-        "<details>\n<summary>Work in progress · selected open PRs</summary>",
+        "[How they work →](https://yaolewu.github.io/#contributions)",
+        "<details>\n<summary>Selected open PRs</summary>",
         table(select_prs(opened, config, "open"), config, "open"),
         f"[All open PRs →]({search_link(author, 'open')}) · "
         f"[Daily sync](https://github.com/{author}/{author}/actions/workflows/sync-prs.yml)",
