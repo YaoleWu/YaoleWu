@@ -55,17 +55,21 @@ def pr_key(pr):
 def select_prs(prs, config, state):
     author = config["author"].lower()
     excluded = set(config["exclude"])
-    featured = set(config["featured"])
-    if state == "merged":
-        featured.update(config.get("featured_merged", []))
     candidates = [pr for pr in prs
                   if not pr["repository"]["isPrivate"]
                   and pr["repository"]["owner"]["login"].lower() != author
                   and not pr["isDraft"]
                   and pr_key(pr) not in excluded
                   and not re.search(r"\b(withdrawn|superseded|do not merge)\b", pr["title"], re.I)]
-    timestamp = "mergedAt" if state == "merged" else "createdAt"
-    candidates.sort(key=lambda pr: (pr_key(pr) in featured, pr[timestamp] or "", pr["url"]), reverse=True)
+    if state == "merged":
+        merged_order = {key: i for i, key in enumerate(config["featured_merged"])}
+        candidates = [pr for pr in candidates if pr_key(pr) in merged_order]
+        candidates.sort(key=lambda pr: merged_order[pr_key(pr)])
+    else:
+        featured = set(config["featured"])
+        candidates.sort(
+            key=lambda pr: (pr_key(pr) in featured, pr["createdAt"], pr["url"]), reverse=True
+        )
     limit = config["limits"][state]
     cap = config["per_project"][state]
     selected, counts = [], Counter()
@@ -86,42 +90,36 @@ def cell(value):
 
 def search_link(author, state):
     query = f"is:pr author:{author} is:public is:{state} -user:{author}"
-    return "https://github.com/pulls?" + urlencode({"q": query})
+    return "https://github.com/search?" + urlencode({"q": query, "type": "pullrequests"})
 
 
 def table(prs, config, state):
     if not prs:
         return "No public upstream PRs to display in this category."
     heading = "Contribution" if state == "merged" else "Proposed change"
-    rows = [f"| Project | {heading} | PR |", "| :--- | :--- | :--- |"]
+    rows = [f"| Project | {heading} |", "| :--- | :--- |"]
     for pr in prs:
         repo = pr["repository"]["nameWithOwner"]
         name = config["project_names"].get(repo, repo)
         title = re.sub(r"^(?:\[(?:bugfix|fix|feat|feature|model|kernel|docs)\]\s*)+", "", pr["title"], flags=re.I)
         if state == "merged":
             title = config.get("featured_merged_descriptions", {}).get(pr_key(pr), title)
-        rows.append(f"| **{cell(name)}** | {cell(title)} | [#{pr['number']}]({pr['url']}) |")
+        rows.append(f"| [**{cell(name)}** #{pr['number']}]({pr['url']}) | {cell(title)} |")
     return "\n".join(rows)
 
 
 def render(config, merged, opened):
-    selected = select_prs(merged, config, "merged")
-    selected_by_key = {pr_key(pr): pr for pr in selected}
-    featured = [selected_by_key[key] for key in config.get("featured_merged", [])
-                if key in selected_by_key]
-    featured = featured[:3]
-
+    author = config["author"]
     return "\n\n".join([
-        "### Selected contributions",
-        "Selected merged upstream pull requests.",
-        table(featured, config, "merged"),
-        f"[All merged upstream PRs →]({search_link(config['author'], 'merged')})",
-        "<details>\n<summary>Open PRs · proposals and work in progress</summary>",
-        "Selected open, non-draft proposals. Titles and status sync from GitHub daily.",
+        "### Merged contributions",
+        table(select_prs(merged, config, "merged"), config, "merged"),
+        f"[All merged PRs →]({search_link(author, 'merged')}) · "
+        "[Notes on these changes →](https://yaolewu.github.io/#contributions)",
+        "<details>\n<summary>Work in progress · selected open PRs</summary>",
         table(select_prs(opened, config, "open"), config, "open"),
-        f"[All open upstream PRs →]({search_link(config['author'], 'open')})",
+        f"[All open PRs →]({search_link(author, 'open')}) · "
+        f"[Daily sync](https://github.com/{author}/{author}/actions/workflows/sync-prs.yml)",
         "</details>",
-        f"[Automatic PR sync](https://github.com/{config['author']}/{config['author']}/actions/workflows/sync-prs.yml) · Scheduled daily for 08:17 Beijing time; GitHub may start it later.",
     ])
 
 

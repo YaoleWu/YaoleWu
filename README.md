@@ -1,58 +1,57 @@
-<p align="center">
-  <img src="assets/profile-illustration.png" alt="Hi, I'm wuyaole. Agent engineering, agent memory, and inference systems." width="100%" />
-</p>
+<a href="https://yaolewu.github.io/"><img align="right" width="39%" src="assets/desk.webp" alt="At my desk in Beijing, with a sleeping cat and a view of the city" /></a>
 
-I build agent tools and contribute to open-source inference systems, from multimodal models to serving and runtime correctness.
+# Hi, I’m wuyaole
 
-我关注 **Agent 工程 && 模型推理优化**，欢迎交流呀。
+I work on **LLM serving and multimodal inference**. I’m interested in what we can reuse between requests, from KV caches to text features for video generation.
+
+I also build tools that help coding agents find the commit or conversation behind a decision.
+
+[**Website ↗**](https://yaolewu.github.io/) · [**中文主页 ↗**](https://yaolewu.github.io/zh/)
+
+### Tools I build
+
+- **[Repository Memory](https://github.com/YaoleWu/repository-memory)** · Search a codebase from the CLI or over MCP and get citations down to the commit, file and line.
+- **[Session Search Pro](https://github.com/YaoleWu/dsh-session-search-pro)** · Find a decision in a live or saved DeepSeek Harness session and read the original exchange.
+- **[DSH Ops Kit](https://github.com/YaoleWu/dsh-ops-kit)** · Plan benchmarks, search project notes and check plugins before release.
 
 <!-- PR-SYNC:START -->
-### Selected contributions
+### Merged contributions
 
-Selected merged upstream pull requests.
+| Project | Contribution |
+| :--- | :--- |
+| [**SGLang** #54682](https://github.com/sgl-project/sglang/pull/54682) | Trace which storage hits actually contribute tokens to prefill. |
+| [**FlashInfer** #10408](https://github.com/flashinfer-ai/flashinfer/pull/10408) | Match FP8 tuning candidates across GPUs using cuBLASLt configuration fields. |
+| [**vLLM** #61799](https://github.com/vllm-project/vllm/pull/61799) | Include CLIP classification tokens when mapping LoRA rows for LLaVA images. |
+| [**FastVideo** #2022](https://github.com/hao-ai-lab/FastVideo/pull/2022) | Reuse text features across MiniMax-H3 video seeds on a single GPU. |
+| [**Mooncake** #5698](https://github.com/kvcache-ai/Mooncake/pull/5698) | Let transfer benchmarks skip warmup to measure the first transfer. |
 
-| Project | Contribution | PR |
-| :--- | :--- | :--- |
-| **FastVideo** | Support Comfy NVFP4-AWQ text encoders for MiniMax H3 | [#1865](https://github.com/hao-ai-lab/FastVideo/pull/1865) |
-| **SGLang** | Recover HiCache host slots after allocation failures | [#46606](https://github.com/sgl-project/sglang/pull/46606) |
-| **FlashInfer** | Reject unsupported GPUs before FP4 quantization | [#7987](https://github.com/flashinfer-ai/flashinfer/pull/7987) |
-
-[All merged upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Amerged+-user%3AYaoleWu)
+[All merged PRs →](https://github.com/search?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Amerged+-user%3AYaoleWu&type=pullrequests) · [Notes on these changes →](https://yaolewu.github.io/#contributions)
 
 <details>
-<summary>Open PRs · proposals and work in progress</summary>
+<summary>Work in progress · selected open PRs</summary>
 
-Selected open, non-draft proposals. Titles and status sync from GitHub daily.
+| Project | Proposed change |
+| :--- | :--- |
+| [**CalvinXKY/InfraTech** #9](https://github.com/CalvinXKY/InfraTech/pull/9) | feat: compare Kimi K3.1 Pro and K3 attention in the 3D viewer |
+| [**vLLM** #75828](https://github.com/vllm-project/vllm/pull/75828) | \[Perf\]\[Pooling\] Overlap image preparation across embedding requests |
+| [**FlashInfer** #11104](https://github.com/flashinfer-ai/flashinfer/pull/11104) | feat(experimental): run Gated DeltaProduct decode and MTP verification on SM12x |
+| [**SGLang** #59291](https://github.com/sgl-project/sglang/pull/59291) | \[Perf\] cp: fill interleaved MoE token count on device |
+| [**Mooncake** #6601](https://github.com/kvcache-ai/Mooncake/pull/6601) | \[Store\] Persist PutEnd OpLog before publishing metadata |
 
-| Project | Proposed change | PR |
-| :--- | :--- | :--- |
-| **SGLang** | \[Perf\] cp: fill interleaved MoE token count on device | [#59291](https://github.com/sgl-project/sglang/pull/59291) |
-| **FlashInfer** | feat(experimental): add SM12x Triton Gated DeltaProduct prefill backend | [#11030](https://github.com/flashinfer-ai/flashinfer/pull/11030) |
-| **kvcache-ai/Mooncake** | \[Store\] Persist PutEnd OpLog before publishing metadata | [#6601](https://github.com/kvcache-ai/Mooncake/pull/6601) |
-| **FlashInfer** | perf(cake\_qsa\_nvfp4): tune split overrides for 110-SM SM120 devices | [#11025](https://github.com/flashinfer-ai/flashinfer/pull/11025) |
-| **SGLang** | \[Perf\] scheduler: Stop prefix matching when prefill reaches its request cap | [#58810](https://github.com/sgl-project/sglang/pull/58810) |
-| **vLLM** | \[Perf\]\[Kimi-K3\] Skip response rescans after opening the tools channel | [#73360](https://github.com/vllm-project/vllm/pull/73360) |
-| **vLLM** | \[Core\] Log CUDA graph dispatch with timed iterations | [#73359](https://github.com/vllm-project/vllm/pull/73359) |
-| **NVIDIA/TensorRT-LLM** | \[#17665\]\[fix\] Bind NIXL completion notifications to transfers | [#23197](https://github.com/NVIDIA/TensorRT-LLM/pull/23197) |
+[All open PRs →](https://github.com/search?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Aopen+-user%3AYaoleWu&type=pullrequests) · [Daily sync](https://github.com/YaoleWu/YaoleWu/actions/workflows/sync-prs.yml)
 
-[All open upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Aopen+-user%3AYaoleWu)
+</details>
+<!-- PR-SYNC:END -->
+
+<details>
+<summary>More projects</summary>
+
+- [Review Workflow](https://github.com/YaoleWu/review-workflow) · Compare independent reviews and resolve disagreements.
+- [Terminal-Bench](https://github.com/YaoleWu/terminal-bench-rl-novita-benchmark) · Test whether a coding agent can add a Novita sandbox backend to Terminal-Bench RL.
+- [Verifiable distributed inference](https://github.com/YaoleWu/Distributed_inference_system_under_ZKP) · My undergraduate project.
 
 </details>
 
-[Automatic PR sync](https://github.com/YaoleWu/YaoleWu/actions/workflows/sync-prs.yml) · Scheduled daily for 08:17 Beijing time; GitHub may start it later.
-<!-- PR-SYNC:END -->
-
-### Agent projects
-
-| Project | What it does |
-| :--- | :--- |
-| **[repository-memory](https://github.com/YaoleWu/repository-memory)** | Source-backed memory for coding agents, with Git citations, a local store, CLI, and MCP server. |
-| **[dsh-ops-kit](https://github.com/YaoleWu/dsh-ops-kit)** | Evidence-driven memory, orchestration, benchmarks, and release workflows for DeepSeek Harness. |
-| **[dsh-session-search-pro](https://github.com/YaoleWu/dsh-session-search-pro)** | Search past and live DeepSeek Harness sessions through its session service. |
-| **[review-workflow](https://github.com/YaoleWu/review-workflow)** | Structured review with independent panelists, disagreement resolution, and a separate critic. |
-
-Also exploring [coding-agent evaluation](https://github.com/YaoleWu/terminal-bench-rl-novita-benchmark) and [verifiable distributed inference](https://github.com/YaoleWu/Distributed_inference_system_under_ZKP).
-
 ---
 
-Based in Beijing · WeChat: **yaole516**
+北京 · 欢迎交流推理优化和智能体记忆 · 微信 **yaole516**

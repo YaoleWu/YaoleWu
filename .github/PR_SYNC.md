@@ -15,15 +15,15 @@ python3 scripts/sync_prs.py
 Only this user's public PRs in repositories owned by others are eligible. Draft,
 closed-unmerged, excluded, withdrawn, and superseded proposals are omitted.
 Each category considers its 100 most recently updated (merged) or created (open)
-search results. The small showcase is selected by merge/creation time, with
-featured work first and a per-project cap. New proposals use their live title.
-Merged proposals move to the merged candidate pool; the display limit can mean
-an older contribution is available through the “all merged” link instead.
+search results. Open proposals use their live title and creation time, with
+featured work first and a per-project cap. After a merge, a PR leaves the open
+list. It appears in the merged showcase only if it is in the curated selection.
 
 Edit `pr-showcase.json` to change display limits, featured PRs, exclusions, or
 project names. The merged showcase displays only `featured_merged` in order,
-with optional `featured_merged_descriptions`; it does not fill missing entries
-with other PRs. Featured status never overrides the PR's actual merge/open state.
+subject to the configured limits and per-project cap. Use
+`featured_merged_descriptions` for custom summaries. The job leaves out missing
+entries and always checks the actual PR state.
 The search window also applies to featured PRs, so an older entry outside the
 most recent 100 merged results is omitted until the selection is updated.
 The initial exclusion is a proposal whose correctness claim was withdrawn.

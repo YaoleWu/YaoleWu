@@ -1,12 +1,12 @@
 {
   "author": "YaoleWu",
   "limits": {
-    "merged": 6,
-    "open": 8
+    "merged": 5,
+    "open": 5
   },
   "per_project": {
     "merged": 3,
-    "open": 2
+    "open": 1
   },
   "featured": [
     "vllm-project/vllm-omni#7425",
@@ -25,16 +25,22 @@
     "MemTensor/memmy-agent": "Memmy Agent",
     "OpenVDN/vdn-minimax-h3": "OpenVDN",
     "NVlabs/Sana": "Sana",
-    "MLT-OSS/FirstData": "FirstData"
+    "MLT-OSS/FirstData": "FirstData",
+    "kvcache-ai/Mooncake": "Mooncake",
+    "NVIDIA/TensorRT-LLM": "TensorRT-LLM"
   },
   "featured_merged": [
-    "hao-ai-lab/FastVideo#1865",
-    "sgl-project/sglang#46606",
-    "flashinfer-ai/flashinfer#7987"
+    "sgl-project/sglang#54682",
+    "flashinfer-ai/flashinfer#10408",
+    "vllm-project/vllm#61799",
+    "hao-ai-lab/FastVideo#2022",
+    "kvcache-ai/Mooncake#5698"
   ],
   "featured_merged_descriptions": {
-    "hao-ai-lab/FastVideo#1865": "Support Comfy NVFP4-AWQ text encoders for MiniMax H3",
-    "sgl-project/sglang#46606": "Recover HiCache host slots after allocation failures",
-    "flashinfer-ai/flashinfer#7987": "Reject unsupported GPUs before FP4 quantization"
+    "sgl-project/sglang#54682": "Trace which storage hits actually contribute tokens to prefill.",
+    "flashinfer-ai/flashinfer#10408": "Match FP8 tuning candidates across GPUs using cuBLASLt configuration fields.",
+    "vllm-project/vllm#61799": "Include CLIP classification tokens when mapping LoRA rows for LLaVA images.",
+    "hao-ai-lab/FastVideo#2022": "Reuse text features across MiniMax-H3 video seeds on a single GPU.",
+    "kvcache-ai/Mooncake#5698": "Let transfer benchmarks skip warmup to measure the first transfer."
   }
 }
