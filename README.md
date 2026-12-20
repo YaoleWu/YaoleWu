@@ -24,9 +24,9 @@ I build [**Repository Memory**](https://github.com/YaoleWu/repository-memory) so
 
 | Project | Proposed change |
 | :--- | :--- |
+| [**vLLM** #75931](https://github.com/vllm-project/vllm/pull/75931) | \[Perf\]\[Scheduler\] Reuse cold Mamba prefixes across queued prompts |
+| [**FlashInfer** #11109](https://github.com/flashinfer-ai/flashinfer/pull/11109) | perf(autotuner): batch distributed cache checks for warm profiles |
 | [**InfraTech** #9](https://github.com/CalvinXKY/InfraTech/pull/9) | feat: compare Kimi K3.1 Pro and K3 attention in the 3D viewer |
-| [**vLLM** #75828](https://github.com/vllm-project/vllm/pull/75828) | \[Perf\]\[Pooling\] Overlap image preparation across embedding requests |
-| [**FlashInfer** #11104](https://github.com/flashinfer-ai/flashinfer/pull/11104) | feat(experimental): run Gated DeltaProduct decode and MTP verification on SM12x |
 | [**SGLang** #59291](https://github.com/sgl-project/sglang/pull/59291) | \[Perf\] cp: fill interleaved MoE token count on device |
 | [**Mooncake** #6601](https://github.com/kvcache-ai/Mooncake/pull/6601) | \[Store\] Persist PutEnd OpLog before publishing metadata |
 
