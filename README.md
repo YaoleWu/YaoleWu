@@ -24,9 +24,9 @@ I build [**Repository Memory**](https://github.com/YaoleWu/repository-memory) so
 
 | Project | Proposed change |
 | :--- | :--- |
-| [**FlashInfer** #11153](https://github.com/flashinfer-ai/flashinfer/pull/11153) | perf(prims\_ts): Skip unused LSE scratch when sparse MLA returns LSE |
+| [**FlashInfer** #11174](https://github.com/flashinfer-ai/flashinfer/pull/11174) | fix(autotuner): reuse tuning choices across relocated wheel installs |
+| [**SGLang** #60151](https://github.com/sgl-project/sglang/pull/60151) | \[Perf\] \[NVIDIA\] dsa: Reuse fixed-top-k FlashMLA schedules for full Kimi-K3.1 prefill chunks |
 | [**deepseek-ai/FlashMLA** #269](https://github.com/deepseek-ai/FlashMLA/pull/269) | Fix dense FMHA backward for expanded and sliced gradients |
-| [**SGLang** #60029](https://github.com/sgl-project/sglang/pull/60029) | \[Perf\] \[NVIDIA\] dsa: Reuse Prims-TS workspace across prepared batch sizes |
 | [**vLLM** #75931](https://github.com/vllm-project/vllm/pull/75931) | \[Perf\]\[Scheduler\] Reuse cold Mamba prefixes across queued prompts |
 | [**InfraTech** #9](https://github.com/CalvinXKY/InfraTech/pull/9) | feat: compare Kimi K3.1 Pro and K3 attention in the 3D viewer |
 
