@@ -24,11 +24,11 @@ I build [**Repository Memory**](https://github.com/YaoleWu/repository-memory) so
 
 | Project | Proposed change |
 | :--- | :--- |
+| [**Mooncake** #6874](https://github.com/kvcache-ai/Mooncake/pull/6874) | \[Store\] Prioritize existing soft pins during memory eviction |
 | [**FlashInfer** #11174](https://github.com/flashinfer-ai/flashinfer/pull/11174) | fix(autotuner): reuse tuning choices across relocated wheel installs |
 | [**SGLang** #60151](https://github.com/sgl-project/sglang/pull/60151) | \[Perf\] \[NVIDIA\] dsa: Reuse fixed-top-k FlashMLA schedules for full Kimi-K3.1 prefill chunks |
 | [**deepseek-ai/FlashMLA** #269](https://github.com/deepseek-ai/FlashMLA/pull/269) | Fix dense FMHA backward for expanded and sliced gradients |
 | [**vLLM** #75931](https://github.com/vllm-project/vllm/pull/75931) | \[Perf\]\[Scheduler\] Reuse cold Mamba prefixes across queued prompts |
-| [**InfraTech** #9](https://github.com/CalvinXKY/InfraTech/pull/9) | feat: compare Kimi K3.1 Pro and K3 attention in the 3D viewer |
 
 [All open PRs →](https://github.com/search?q=is%3Apr+author%3AYaoleWu+is%3Apublic+is%3Aopen+-user%3AYaoleWu&type=pullrequests) · [Daily sync](https://github.com/YaoleWu/YaoleWu/actions/workflows/sync-prs.yml)
 
